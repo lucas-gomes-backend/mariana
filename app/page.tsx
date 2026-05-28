@@ -33,21 +33,17 @@ export default function LovePage() {
 
       {!isLoading && (
         <main className="relative min-h-screen overflow-hidden">
-          {/* Elementos flutuantes de fundo */}
           <FloatingHearts />
           <TwinklingStars />
 
-          {/* Seções do site */}
           <HeroSection />
           <LettersSection />
           <ThingsSection />
           <TimelineSection />
           <FinalSection />
 
-          {/* Player de música */}
           <MusicPlayer />
 
-          {/* Footer */}
           <footer className="py-8 text-center bg-secondary/20">
             <p
               className="text-muted-foreground"
